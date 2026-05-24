@@ -4,7 +4,7 @@ A collection of **Python-based Discrete Mathematics programs and notebooks** cov
 
 ---
 
-## 📌 About the Repository
+## About the Repository
 
 This repository contains Python implementations of various **Discrete Mathematics** topics.  
 It is designed to help students understand mathematical concepts through code and practical notebook-based examples.
@@ -25,7 +25,7 @@ These topics are reflected in the notebook files currently present in the reposi
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 The main goals of this repository are:
 
@@ -36,7 +36,7 @@ The main goals of this repository are:
 
 ---
 
-## 📂 Repository Contents
+## Repository Contents
 
 ### 1. Set Theory
 - Cartesian Product
@@ -61,7 +61,7 @@ These sections are based on the current notebook files in the repo. :contentRefe
 
 ---
 
-## 📘 Files Included
+## Files Included
 
 - Cartesian Product & Cardinality of Sets.ipynb
 - Cayley table using python.ipynb
@@ -75,15 +75,7 @@ The repository is currently made up entirely of **Jupyter Notebooks**. :contentR
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **Python**
 - **Jupyter Notebook**
-
----
-## ✍️ Author
-Rudranarayan Jena
-
-GitHub :
-* [GitHub Profile](https://github.com/liambrooks-lab)
----
